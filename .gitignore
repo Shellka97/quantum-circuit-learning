@@ -6,6 +6,11 @@ __pycache__/
 # C extensions
 *.so
 
+.dotnet/
+.config/
+.local/
+bin/
+
 # Distribution / packaging
 .Python
 build/
@@ -265,3 +270,26 @@ secrets.py
 *.backup
 *_backup*
 *BACKUP*
+.config/Code/User/keybindings.json
+.config/htop/htoprc
+snap/snapd-desktop-integration/current
+snap/snapd-desktop-integration/315/.last_revision
+snap/snapd-desktop-integration/315/.themes
+test/2_qubits/2q_chunk_0_first1000_test.pt
+test/2_qubits/test_chunk_0.pt
+test/3_qubits/3q_chunk_0_first150_test.pt
+test/3_qubits/test_chunk_0.pt
+test_prev/2_qubits/test_chunk_0.pt
+test_prev/3_qubits/test_chunk_0.pt
+test_prev/4_qubits/test_chunk_0.pt
+.lesshst
+.profile
+.python_history
+.viminfo
+.wget-hsts
+examples.desktop
+gpu_performance_results.json
+srv_mamba_best.pt
+.bash_history
+.bash_logout
+.bashrc
